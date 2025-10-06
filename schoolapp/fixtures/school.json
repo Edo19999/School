@@ -1,0 +1,9 @@
+[
+  {"model": "schoolapp.teacher", "pk": 1, "fields": {"name": "Иван Иванов", "subject": "Математика"}},
+  {"model": "schoolapp.teacher", "pk": 2, "fields": {"name": "Пётр Петров", "subject": "Физика"}},
+  {"model": "schoolapp.teacher", "pk": 3, "fields": {"name": "Светлана Сидорова", "subject": "Литература"}},
+
+  {"model": "schoolapp.student", "pk": 1, "fields": {"name": "Алексей", "teacher": 1}},
+  {"model": "schoolapp.student", "pk": 2, "fields": {"name": "Мария", "teacher": 2}},
+  {"model": "schoolapp.student", "pk": 3, "fields": {"name": "Ольга", "teacher": 3}}
+]

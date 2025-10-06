@@ -1,0 +1,77 @@
+[
+  {
+    "model": "newsapp.tag",
+    "pk": 1,
+    "fields": {"name": "Политика"}
+  },
+  {
+    "model": "newsapp.tag",
+    "pk": 2,
+    "fields": {"name": "Экономика"}
+  },
+  {
+    "model": "newsapp.tag",
+    "pk": 3,
+    "fields": {"name": "Спорт"}
+  },
+  {
+    "model": "newsapp.article",
+    "pk": 1,
+    "fields": {
+      "title": "Выборы 2025",
+      "text": "Текст статьи про выборы...",
+      "image": "",
+      "published_at": "2025-10-06T10:00:00Z"
+    }
+  },
+  {
+    "model": "newsapp.article",
+    "pk": 2,
+    "fields": {
+      "title": "Рост ВВП",
+      "text": "Текст статьи про экономику...",
+      "image": "",
+      "published_at": "2025-10-05T12:30:00Z"
+    }
+  },
+  {
+    "model": "newsapp.article",
+    "pk": 3,
+    "fields": {
+      "title": "Финал чемпионата",
+      "text": "Текст статьи про спорт...",
+      "image": "",
+      "published_at": "2025-10-04T09:15:00Z"
+    }
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 1,
+    "fields": {"article": 1, "tag": 1, "is_main": true}
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 2,
+    "fields": {"article": 1, "tag": 2, "is_main": false}
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 3,
+    "fields": {"article": 2, "tag": 2, "is_main": true}
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 4,
+    "fields": {"article": 2, "tag": 1, "is_main": false}
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 5,
+    "fields": {"article": 3, "tag": 3, "is_main": true}
+  },
+  {
+    "model": "newsapp.scope",
+    "pk": 6,
+    "fields": {"article": 3, "tag": 2, "is_main": false}
+  }
+]

@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>Список учеников</h1>
+  <ul>
+    {% for student in students %}
+      <li>
+        <strong>{{ student.name }}</strong>
+        <div>
+          Учителя:
+          {% for teacher in student.teachers.all %}
+            <div>{{ teacher.name }} — {{ teacher.subject }}</div>
+          {% endfor %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}

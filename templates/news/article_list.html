@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+  <h1>Новости</h1>
+  <ul>
+    {% for article in articles %}
+      <li>
+        <a href="{% url 'article_detail' article.pk %}"><strong>{{ article.title }}</strong></a>
+        <div>
+          {% for scope in article.scopes.all %}
+            <span class="badge {% if scope.is_main %}badge-primary{% else %}badge-secondary{% endif %}">{{ scope.tag.name }}</span>
+          {% endfor %}
+        </div>
+      </li>
+    {% endfor %}
+  </ul>
+{% endblock %}
